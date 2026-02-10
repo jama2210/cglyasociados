@@ -1,0 +1,1249 @@
+  <!DOCTYPE html>
+  <html lang="es">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>CGL & Asociados</title>
+    <meta name="title" content="Barber - Barbers & Hair Cutting">
+    <meta name="description" content="This is a barber html template made by codewithsadee">
+
+    <link rel="shortcut icon" href="./assets/images2/logo_carlos.png" type="image/svg+xml">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rubik:wght@300,400;700&display=swap"
+      rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/flaticon.min.css">
+
+    <link rel="preload" as="image" href="./assets/images2/hero.jpg">
+
+  </head>
+
+  <body id="top">
+
+    <!-- 
+      - #HEADER
+    -->
+
+    <header class="header">
+
+      <div class="header-top">
+        <div class="container">
+
+          <ul class="header-top-list">
+
+            <li class="header-top-item">
+              <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+
+              <p class="item-title">Llama al :</p>
+
+              <a href="tel:+56990812177" class="item-link">990812177</a>
+            </li>
+
+            <li class="header-top-item">
+              <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+
+              <p class="item-title">Horarios :</p>
+
+              <p class="item-text">Lunes - Viernes, 08 am - 09 pm</p>
+            </li>
+
+            <li>
+              <ul class="social-list">
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-twitter"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-youtube"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                  </a>
+                </li>
+
+              </ul>
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+
+      <div class="header-bottom" data-header>
+        <div class="container">
+
+          <a href="#" class="logo">
+            CGL
+            <span class="span">& Asociados</span>
+          </a>
+
+          <nav class="navbar container" data-navbar>
+            <ul class="navbar-list">
+
+              <!-- <li class="navbar-item">
+                <a href="#home" class="navbar-link" data-nav-link>Inicio</a>
+              </li> -->
+
+              <li class="navbar-item">
+                <a href="#services" class="navbar-link" data-nav-link>Servicios</a>
+              </li>
+
+              <li class="navbar-item">
+                <a href="#pricing" class="navbar-link" data-nav-link>Proyectos</a>
+              </li>
+
+              <li class="navbar-item">
+                <a href="#gallery" class="navbar-link" data-nav-link>Nosotros</a>
+              </li>
+
+              <li class="navbar-item">
+                <a href="#appointment" class="navbar-link" data-nav-link>Contacto</a>
+              </li>
+
+              <!-- <li class="navbar-item">
+                <a href="#" class="navbar-link" data-nav-link>Contact</a>
+              </li> -->
+
+            </ul>
+          </nav>
+
+          <button class="nav-toggle-btn" aria-label="toggle menu" data-nav-toggler>
+            <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+          </button>
+
+          <a href="#appointment" class="btn has-before">
+            <span class="span">Cotiza con nosotros</span>
+
+            <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+          </a>
+
+        </div>
+      </div>
+
+    </header>
+
+
+
+
+
+    <main>
+      <article>
+
+        <!-- 
+          - #HERO
+        -->
+
+        <section class="section hero has-before has-bg-image" id="home" aria-label="home"
+          style="background-image: url('./assets/images2/hero.jpg')">
+          <div class="container">
+
+            <h1 class="h1 hero-title">Construcción Soldadura</h1>
+
+            <p class="hero-text">
+              Con más de 10 años de experiencia nos comprometemos con cada proyecto. Soluciones duraderas para sus necesidades
+            </p>
+
+            <a href="#appointment" class="btn has-before">
+              <span class="span">Cotiza ahora</span>
+
+              <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+            </a>
+
+          </div>
+        </section>
+
+
+
+
+
+        <!-- 
+          - #SERVICE
+        -->
+
+        <section class="section service" id="services" aria-label="services">
+          <div class="container">
+
+            <h2 class="h2 section-title text-center font-bold">Nuestros Servicios</h2>
+
+            <p class="section-text text-center">
+              Construcción, soldadura, automatizaciones, instalaciones electricas y más.
+            </p>
+
+            <ul class="grid-list">
+
+              <li>
+                <div class="service-card">
+
+                  <!-- <div class="card-icon">
+                    <i class="flaticon-salon"></i>
+                  </div> -->
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Construcción</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Soluciones integrales para tus proyectos, desde cimientos hasta acabados.
+                  </p>
+
+                  <a href="#appointment" class="card-btn" aria-label="more">
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="service-card">
+
+                  <!-- <div class="card-icon">
+                    <i class="flaticon-shampoo"></i>
+                  </div> -->
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Soldadura</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Trabajos de soldadura de alta precisión y durabilidad.
+                  </p>
+
+                  <a href="#appointment" class="card-btn" aria-label="more">
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="service-card">
+
+                  <!-- <div class="card-icon">
+                    <i class="flaticon-hot-stone"></i>
+                  </div> -->
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Instalaciones electricas</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Instalaciones seguras y efecientes para tu hogar o negocio.
+                  </p>
+
+                  <a href="#appointment" class="card-btn" aria-label="more">
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="service-card">
+
+                  <!-- <div class="card-icon">
+                    <i class="flaticon-treatment"></i>
+                  </div> -->
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Armado de portones</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Diseño, fabricación e instalación de portones automaticos o manuales.
+                  </p>
+
+                  <a href="#appointment" class="card-btn" aria-label="more">
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="service-card">
+
+                  <!-- <div class="card-icon">
+                    <i class="flaticon-shaving-razor"></i>
+                  </div> -->
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Automatizaciones</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Implementación de tableros de control y sistemas de monitoreo .
+                  </p>
+
+                  <a href="#appointment" class="card-btn" aria-label="more">
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="service-card">
+
+                  <!-- <div class="card-icon">
+                    <i class="flaticon-hair-dye"></i>
+                  </div> -->
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Mantenimiento preventivo</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Servicio de reparación y mantenimiento para prolongar la vida útil de sus instalaciones.
+                  </p>
+
+                  <a href="#appointment" class="card-btn" aria-label="more">
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+        </section>
+
+
+
+
+
+        <!-- 
+          - #PRICING
+        -->
+
+        <section class="section pricing has-bg-image has-before" id="pricing" aria-label="pricing"
+          style="background-image: url('./assets/images2/2.jpg')">
+          <div class="container">
+
+            <h2 class="h2 section-title text-center font-bold">+ De 50 proyectos terminados</h2>
+
+            <p class="section-text text-center">
+              Desde techos, intalaciones electricas, portones, automatizaciones, galpones y más. Te mostramos nuestro trabajo.
+            </p>
+
+            <div class="pricing-tab-container">
+
+              <ul class="tab-filter">
+
+                <li>
+                  <button class="filter-btn active" data-filter-btn="all">
+                    <!-- <div class="btn-icon">
+                      <i class="flaticon-beauty-salon" aria-hidden="true"></i>
+                    </div> -->
+
+                    <p class="btn-text">Todos</p>
+                  </button>
+                </li>
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="beauty-spa">
+                    <!-- <div class="btn-icon">
+                      <i class="flaticon-relax" aria-hidden="true"></i>
+                    </div> -->
+
+                    <p class="btn-text">Electricidad</p>
+                  </button>
+                </li>
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="body-treatments">
+                    <!-- <div class="btn-icon">
+                      <i class="flaticon-massage" aria-hidden="true"></i>
+                    </div> -->
+
+                    <p class="btn-text">Automatizaciones</p>
+                  </button>
+                </li>
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="face-washing">
+                    <!-- <div class="btn-icon">
+                      <i class="flaticon-spa" aria-hidden="true"></i>
+                    </div> -->
+
+                    <p class="btn-text">Remodelaciones</p>
+                  </button>
+                </li>
+
+                <!-- <li>
+                  <button class="filter-btn" data-filter-btn="meditations">
+                    <div class="btn-icon">
+                      <i class="flaticon-yoga" aria-hidden="true"></i>
+                    </div>
+
+                    <p class="btn-text">Soldadura</p>
+                  </button>
+                </li> -->
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="shaving">
+                    <!-- <div class="btn-icon">
+                      <i class="flaticon-razor-blade" aria-hidden="true"></i>
+                    </div> -->
+
+                    <p class="btn-text">Construcción</p>
+                  </button>
+                </li>
+
+              </ul>
+
+              <ul class="grid-list1">
+
+                <!-- <li data-filter="shaving">
+                  <div class="pricing-card">
+
+                  <img src="./assets/images2/2.jpg" 
+                  width="150" 
+                  height="150" 
+                  alt="Descripción de la imagen" 
+                  class="rounded-lg object-cover">
+                  </div>
+                </li>
+
+                <li data-filter="shaving">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-2.jpg" width="90" height="90" alt="Shaving & Facial"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Shaving & Facial</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="45">$45</data>
+
+                  </div>
+                </li>
+
+                <li data-filter="face-washing">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-3.jpg" width="90" height="90" alt="Hair Color & Wash"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Hair Color & Wash</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="35">$35</data>
+
+                  </div>
+                </li>
+
+                <li data-filter="body-treatments">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-4.jpg" width="90" height="90" alt="Body Massage"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Body Massage</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="56">$56</data>
+
+                  </div>
+                </li>
+
+                <li data-filter="beauty-spa">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-5.jpg" width="90" height="90" alt="Beauty & Spa"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Beauty & Spa</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="27">$27</data>
+
+                  </div>
+                </li>
+
+                <li data-filter="face-washing">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-6.jpg" width="90" height="90" alt="Facial & Face Wash"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Facial & Face Wash</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="63">$63</data>
+
+                  </div>
+                </li>
+
+                <li data-filter="body-treatments">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-7.jpg" width="90" height="90" alt="Backbone Massage"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Backbone Massage</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="43">$43</data>
+
+                  </div>
+                </li>
+
+                <li data-filter="meditations">
+                  <div class="pricing-card">
+
+                    <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                      <img src="./assets/images/pricing-8.jpg" width="90" height="90" alt="Meditation & Massage"
+                        class="img-cover">
+                    </figure>
+
+                    <div class="wrapper">
+                      <h3 class="h3 card-title">Meditation & Massage</h3>
+
+                      <p class="card-text">Clean & simple 30-40 minutes</p>
+                    </div>
+
+                    <data class="card-price" value="74">$74</data>
+
+                  </div>
+                </li> -->
+
+                <!-- Construcciones -->
+                <li data-filter="shaving">
+                <img src="./assets/images2/construcciones/1.jpg" alt="Imagen 1" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/3.jpg" alt="Imagen 2" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/4.jpg" alt="Imagen 3" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/5.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/6.jpg" alt="Imagen 5" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/7.jpg" alt="Imagen 6" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/8.jpg" alt="Imagen 7" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/9.jpg" alt="Imagen 8" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/portones1.jpg" alt="Imagen 8" class="grid-img">
+                </li>    
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/portones2.jpg" alt="Imagen 8" class="grid-img">
+                </li>    
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/proyecto1.1.jpg" alt="Imagen 8" class="grid-img">
+                </li>
+                <li data-filter="shaving">
+                  <img src="./assets/images2/construcciones/proyecto1.jpg" alt="Imagen 8" class="grid-img">
+                </li>   
+                
+                <!-- Remodelaciones -->
+
+                <li data-filter="face-washing">
+                <img src="./assets/images2/remodelaciones/2.jpg" alt="Imagen 1" class="grid-img">
+                </li>
+                <li data-filter="face-washing">
+                  <img src="./assets/images2/remodelaciones/3.jpg" alt="Imagen 2" class="grid-img">
+                </li>
+                <li data-filter="face-washing">
+                  <img src="./assets/images2/remodelaciones/4.jpg" alt="Imagen 3" class="grid-img">
+                </li>
+                <li data-filter="face-washing">
+                  <img src="./assets/images2/remodelaciones/5.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+
+                <!-- Automatizaciones -->
+                
+                <li data-filter="body-treatments">
+                <img src="./assets/images2/automatizaciones/1.jpg" alt="Imagen 1" class="grid-img">
+                </li>
+                <li data-filter="body-treatments">
+                  <img src="./assets/images2/automatizaciones/3.jpg" alt="Imagen 2" class="grid-img">
+                </li>
+                <li data-filter="body-treatments">
+                  <img src="./assets/images2/automatizaciones/4.jpg" alt="Imagen 3" class="grid-img">
+                </li>
+                <li data-filter="body-treatments">
+                  <img src="./assets/images2/automatizaciones/5.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+
+              <!-- beauty-spa -->
+
+              <li data-filter="beauty-spa">
+                <img src="./assets/images2/electricidad/2.jpg" alt="Imagen 1" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/3.jpg" alt="Imagen 2" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/4.jpg" alt="Imagen 3" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/5.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/6.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/8.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/9.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+                <li data-filter="beauty-spa">
+                  <img src="./assets/images2/electricidad/tablero-electrico.jpg" alt="Imagen 4" class="grid-img">
+                </li>
+              </ul>
+
+            </div>
+
+          </div>
+        </section>
+
+        <section class="section videos has-bg-image has-before" id="videos" aria-label="videos"
+        style="background-image: url('./assets/images2/construcciones/4.jpg')">
+        <div class="container">
+
+        <h2 class="h2 section-title text-center font-bold">Nuestros Proyectos en Acción</h2>
+
+        <p class="section-text text-center">
+          Observa cómo trabajamos en cada proyecto: soldadura, construcción, automatizaciones y más.
+        </p>
+
+    <div class="videos-container">
+      <ul class="grid-list-videos">
+
+        <!-- Ejemplos de videos locales -->
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0">
+            <source src="./assets/videos/video1.mp4" type="video/mp4" >
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video2.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0">
+            <source src="./assets/videos/video3.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0">
+            <source src="./assets/videos/video5.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0">
+            <source src="./assets/videos/video6.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0">
+            <source src="./assets/videos/video7.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video8.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video9.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video10.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video11.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video12.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video13.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video14.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+        <li>
+          <video class="grid-video" controls muted onvolumechange="this.volume=0" >
+            <source src="./assets/videos/video15.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </li>
+
+
+
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+        <!-- 
+          - #GALLERY
+        -->
+
+        <section class="section gallery" id="gallery" aria-label="photo gallery">
+          <div class="container">
+
+            <div class="title-wrapper">
+
+              <div>
+                <h2 class="h2 section-title font-bold">Aquí en CGL & Asociados</h2>
+
+                <p class="section-text">
+                  Construimos los proyectos de nuestros clientes de manera satisfactoria.
+                  <strong>Conoce nuestro equipo con mas de 10 años de experiencia</strong>.
+                </p>
+              </div>
+
+              <a href="#appointment" class="btn has-before">
+                <span class="span">Cotiza tu proyecto</span>
+
+                <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+              </a>
+
+            </div>
+
+            <ul class="grid-list">
+
+              <li>
+                <div class="gallery-card">
+
+                  <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                    <img src="./assets/images2/hero.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                      class="img-cover">
+                  </figure>
+
+                  <div class="card-content">
+
+                    <h3 class="h3 card-title">Construyendo tus ideas</h3>
+
+                    <p class="card-text">Cotiza con CGL & Asociados</p>
+
+                    <a href="#appointment" class="card-btn" aria-label="Read more">
+                      <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                    </a>
+
+                  </div>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="gallery-card">
+
+                  <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                    <img src="./assets/images2/nosotros.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                      class="img-cover">
+                  </figure>
+
+                  <div class="card-content">
+
+                    <h3 class="h3 card-title">Construyendo tus ideas</h3>
+
+                    <p class="card-text">Cotiza con CGL & Asociados</p>
+
+                    <a href="#appointment" class="card-btn" aria-label="Read more">
+                      <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                    </a>
+
+                  </div>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="gallery-card">
+
+                  <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                    <img src="./assets/images2/nosotros1.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                      class="img-cover">
+                  </figure>
+
+                  <div class="card-content">
+
+                    <h3 class="h3 card-title">Construyendo tus ideas</h3>
+
+                    <p class="card-text">Cotiza con CGL & Asociados</p>
+
+                    <a href="#appointment" class="card-btn" aria-label="Read more">
+                      <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                    </a>
+
+                  </div>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="gallery-card">
+
+                  <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                    <img src="./assets/images2/asociados.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                      class="img-cover">
+                  </figure>
+
+                  <div class="card-content">
+
+                    <h3 class="h3 card-title">Construyendo tus ideas</h3>
+
+                    <p class="card-text">Cotiza con CGL & Asociados</p>
+
+                    <a href="#appointment" class="card-btn" aria-label="Read more">
+                      <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                    </a>
+
+                  </div>
+
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+        </section>
+
+
+
+
+
+        <!-- 
+          - #APPOINTMENT
+        -->
+
+        <section class="section appoin" id="appointment" aria-label="appointment">
+          <div class="container">
+
+            <div class="appoin-card" id="appoin-card">
+
+              <figure class="card-banner img-holder" style="--width: 250; --height: 500;">
+                <img src="./assets/images2/construcciones/portones1.jpg" width="250" height="500" loading="lazy" alt=""
+                  class="img-cover">
+              </figure>
+
+              <div class="card-content">
+
+                <h2 class="h2 section-title font-bold">TU FUTURO PROYECTO CON NOSOTROS</h2>
+
+                <p class="section-text">
+                  Llena el formulario y nos pondremos en contacto.
+                </p>
+
+                <form action="https://formspree.io/f/xovyaljy" method="post" class="appoin-form" id="contact-form">
+
+                  <div class="input-wrapper">
+                    <input type="text" name="nombre" placeholder="Nombre & Apellido" required class="input-field">
+
+                    <input type="email" name="correo" placeholder="Correo Electronico" required class="input-field">
+                  </div>
+
+                  <div class="input-wrapper">
+                    <input type="text" name="telefono" placeholder="Numero de telefono" required class="input-field">
+
+                    <select name="servicio" class="input-field">
+
+                      <option value="Select category">¿Qué necesitas?</option>
+                      <option value="construccion">Construcción</option>
+                      <option value="electricidad">Instalación electrica</option>
+                      <option value="automatizacion">Automatización</option>
+                      <option value="armado portones">Armador de portones</option>
+                      <option value="soldadura">Soldadura</option>
+                      <option value="otro">Otro</option>
+                    </select>
+                  </div>
+
+
+                  <textarea name="mensaje" placeholder="Comentanos brevemente que idea tienes..." required class="input-field"></textarea>
+
+                  <button type="submit" class="form-btn" id="submit-btn">
+                    <span class="span">Enviar ahora</span>
+
+                    <!-- <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon> -->
+                  </button>
+
+                  <div id="form-message" class="text-sm text-gray-600 mt-4 sm:mt-0 text-center sm:text-left w-full sm:w-auto"></div>
+
+
+                </form>
+
+              </div>
+
+              <figure class="card-banner img-holder" style="--width: 250; --height: 500;">
+                <img src="./assets/images2/electricidad/tablero-electrico.jpg" width="250" height="500" loading="lazy" alt=""
+                  class="img-cover">
+              </figure>
+
+            </div>
+
+          </div>
+        </section>
+
+      </article>
+    </main>
+
+
+
+
+
+    <!-- 
+      - #FOOTER
+    -->
+
+    <footer class="footer has-bg-image" style="background-image: url('./assets/images/footer-bg.png')">
+      <div class="container">
+
+        <div class="footer-top">
+
+          <div class="footer-brand">
+
+            <a href="#" class="logo">
+              CGL
+              <span class="span">& Asociados</span>
+            </a>
+
+            <form action="https://formspree.io/f/xovyaljy" method="post" class="input-wrapper">
+
+              <input type="email" name="Correo Electronico" placeholder="Dejanos tu correo y te contactamos" required class="email-field">
+
+              <button type="submit" class="btn has-before">
+                <span class="span">Enviar</span>
+
+                <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+              </button>
+
+            </form>
+
+          </div>
+
+          <div class="footer-link-box">
+
+            <ul class="footer-list">
+
+              <li>
+                <p class="footer-list-title">Tu proyecto en manos profesionales</p>
+              </li>
+
+              <li>
+                <a href="#" class="footer-link has-before">Calidad</a>
+              </li>
+
+              <li>
+                <a href="#" class="footer-link has-before">Responsabilidad</a>
+              </li>
+
+              <li>
+                <a href="#" class="footer-link has-before">Seguridad</a>
+              </li>
+
+              <li>
+                <a href="#" class="footer-link has-before">Mantención</a>
+              </li>
+
+              <li>
+                <a href="#" class="footer-link has-before">Constancia</a>
+              </li>
+
+            </ul>
+
+            <ul class="footer-list">
+
+              <li>
+                <p class="footer-list-title">Servicios</p>
+              </li>
+
+              <li>
+                <a href="#appointment" class="footer-link has-before">Construcción</a>
+              </li>
+
+              <li>
+                <a href="#appointment" class="footer-link has-before">Soldadura</a>
+              </li>
+
+              <li>
+                <a href="#appointment" class="footer-link has-before">Instalaciones Electricas</a>
+              </li>
+
+              <li>
+                <a href="#appointment" class="footer-link has-before">Automatizaciones</a>
+              </li>
+
+              <li>
+                <a href="#appointment" class="footer-link has-before">Portones Electricos</a>
+              </li>
+
+            </ul>
+
+            <!-- <ul class="footer-list">
+
+              <li>
+                <p class="footer-list-title">Recent News</p>
+              </li>
+
+              <li>
+                <div class="blog-card">
+
+                  <figure class="card-banner img-holder" style="--width: 70; --height: 75;">
+                    <img src="./assets/images/footer-blog-1.jpg" width="70" height="75" loading="lazy"
+                      alt="The beginners guide to Henna Brows in Brisbane" class="img-cover">
+                  </figure>
+
+                  <div class="card-content">
+                    <h3>
+                      <a href="#" class="card-title">The beginners guide to Henna Brows in Brisbane</a>
+                    </h3>
+
+                    <div class="card-date">
+                      <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+
+                      <time datetime="2022-08-25">25 August 2022</time>
+                    </div>
+                  </div>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="blog-card">
+
+                  <figure class="card-banner img-holder" style="--width: 70; --height: 75;">
+                    <img src="./assets/images/footer-blog-2.jpg" width="70" height="75" loading="lazy"
+                      alt="How do I get rid of unwanted hair on my face?" class="img-cover">
+                  </figure>
+
+                  <div class="card-content">
+                    <h3>
+                      <a href="#" class="card-title">How do I get rid of unwanted hair on my face?</a>
+                    </h3>
+
+                    <div class="card-date">
+                      <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+
+                      <time datetime="2022-08-25">25 August 2022</time>
+                    </div>
+                  </div>
+
+                </div>
+              </li>
+
+            </ul> -->
+
+            <ul class="footer-list">
+
+              <li>
+                <p class="footer-list-title">Datos de contacto</p>
+              </li>
+
+              <li class="footer-list-item">
+                <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+
+                <address class="contact-link">
+                  Santiago Centro
+                </address>
+              </li>
+
+              <li class="footer-list-item">
+                <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+
+                <a href="tel:+56990812177" class="contact-link">+56990812177</a>
+              </li>
+
+              <li class="footer-list-item">
+                <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+
+                <span class="contact-link">Lunes - Viernes, 08 am - 09 pm</span>
+              </li>
+
+              <li class="footer-list-item">
+                <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+
+                <a href="mailto:support@gmail.com" class="contact-link">contacto@cglyasociados.cl</a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">
+            &copy; 2025 <a href="#" class="copyright-link">Todos los</a>. derechos reservados.
+          </p>
+        </div>
+
+      </div>
+    </footer>
+
+
+
+
+
+    <!-- 
+      - #BACK TO TOP
+    -->
+
+    <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+      <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+    </a>
+
+
+
+
+
+    <!-- 
+      - custom js link
+    -->
+    <script src="./assets/js/script.js" defer></script>
+
+    <!-- 
+      - ionicon link
+    -->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+    <script>
+      const form = document.getElementById('contact-form');
+                      const submitBtn = document.getElementById('submit-btn');
+                      const msg = document.getElementById('form-message');
+                      const FORM_ENDPOINT = form.action; 
+
+                      form.addEventListener('submit', async (e) => {
+                          e.preventDefault();
+                          submitBtn.disabled = true;
+                          submitBtn.innerHTML = '<svg class="animate-spin h-5 w-5 text-white inline-block mr-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Enviando...';
+                          msg.innerText = '';
+                          msg.classList.remove('text-red-600', 'text-green-600');
+
+                          const data = new FormData(form);
+                          try {
+                              const res = await fetch(FORM_ENDPOINT, {
+                                  method: 'POST',
+                                  body: data,
+                                  headers: { 'Accept': 'application/json' }
+                              });
+
+                              if (res.ok) {
+                                  form.reset();
+                                  msg.innerText = '¡Gracias! Tu mensaje fue enviado. Te contactaremos pronto.';
+                                  msg.classList.add('text-green-600');
+                              } else {
+                                  const result = await res.json();
+                                  throw new Error(result.error || 'No se pudo enviar el formulario');
+                              }
+                          } catch (err) {
+                              msg.innerText = 'Error al enviar: ' + err.message;
+                              msg.classList.add('text-red-600');
+                              console.error('Error de Formspree:', err);
+                          } finally {
+                              submitBtn.disabled = false;
+                              submitBtn.innerHTML = 'Enviar mensaje';
+                          }
+                      });
+    </script>
+
+  </body>
+
+  </html>
